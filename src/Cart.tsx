@@ -23,6 +23,10 @@ function Cart(props) {
       {showSummary && (
         <div className="modal-overlay" onClick={toggleSummary}>
           <div className="cart-summary" onClick={(e) => e.stopPropagation()}>
+            <button className="cart-close" onClick={toggleSummary}>
+              ×
+            </button>
+
             <h2 className="summary-title">Order Summary</h2>
 
             {items.length === 0 ? (

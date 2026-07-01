@@ -1,0 +1,91 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.modal {
+  background-color: black;
+  border: 2px solid purple;
+  border-radius: 10px;
+
+  width: 420px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.modal input,
+.modal select,
+.modal textarea {
+  width: 100%;
+  padding: 8px;
+
+  border-radius: 6px;
+  border: 1px solid purple;
+
+  background-color: #111;
+  color: white;
+
+  outline: none;
+}
+
+/* Placeholder styling */
+.modal input::placeholder,
+.modal textarea::placeholder {
+  color: #aaa;
+}
+
+/* Textarea */
+.modal textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* Buttons */
+.modal button {
+  padding: 10px;
+  border-radius: 6px;
+
+  border: 1px solid purple;
+  background-color: black;
+
+  color: white;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.modal button:hover {
+  background-color: purple;
+  color: white;
+}
+
+/* Button spacing */
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
